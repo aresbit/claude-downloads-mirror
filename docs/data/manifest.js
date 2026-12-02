@@ -1,6 +1,6 @@
 window.MIRROR_MANIFEST = {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:36:29Z",
+  "generated_at": "2026-12-02T03:03:05Z",
   "mirror": {
     "owner": "aresbit",
     "repo": "claude-downloads-mirror",
@@ -175,185 +175,185 @@ window.MIRROR_MANIFEST = {
     {
       "id": "claude-science",
       "name": "Claude Science",
-      "version": "0.1.75",
-      "tag": "science-v0.1.75",
+      "version": "0.1.76",
+      "tag": "science-v0.1.76",
       "artifacts": [
         {
           "id": "science-macos-apple-silicon",
           "os": "macOS",
           "arch": "Apple Silicon",
           "variant": "Installer",
-          "file": "Claude-Science-0.1.75-macOS-apple-silicon.dmg",
-          "size": 88102681,
+          "file": "Claude-Science-0.1.76-macOS-apple-silicon.dmg",
+          "size": 88149412,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-science/0.1.75/mac-arm64.dmg",
-          "source_url": "https://downloads.claude.ai/claude-science/0.1.75/mac-arm64.dmg",
-          "sha256": "c17d75501dda02d777b332dd31c205d2401d6c13a77bc1a2fbce4b5b2bfcdd0b"
+          "relay_url": "https://downloads.claude.ai/claude-science/0.1.76/mac-arm64.dmg",
+          "source_url": "https://downloads.claude.ai/claude-science/0.1.76/mac-arm64.dmg",
+          "sha256": "364f2fa29f01088a8342972c16ed6ea44179df07c33322599700eb570791bdce"
         },
         {
           "id": "science-macos-intel",
           "os": "macOS",
           "arch": "Intel",
           "variant": "Installer",
-          "file": "Claude-Science-0.1.75-macOS-intel.dmg",
-          "size": 92609583,
+          "file": "Claude-Science-0.1.76-macOS-intel.dmg",
+          "size": 92665268,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-science/0.1.75/mac-x64.dmg",
-          "source_url": "https://downloads.claude.ai/claude-science/0.1.75/mac-x64.dmg",
-          "sha256": "5f3849aaaff2636956f7f30ba1f0223a3772b8506d5a248e4f421b92965fc821"
+          "relay_url": "https://downloads.claude.ai/claude-science/0.1.76/mac-x64.dmg",
+          "source_url": "https://downloads.claude.ai/claude-science/0.1.76/mac-x64.dmg",
+          "sha256": "93ae9b47ceab592bf95bd0e05cc5b04fc349dd5782e62d58d2667801d8fea61a"
         },
         {
           "id": "science-windows-x64",
           "os": "Windows",
           "arch": "x64",
           "variant": "Installer",
-          "file": "Claude-Science-0.1.75-Windows-x64.exe",
-          "size": 190313120,
+          "file": "Claude-Science-0.1.76-Windows-x64.exe",
+          "size": 190444704,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-science/0.1.75/windows-x64.exe",
-          "source_url": "https://downloads.claude.ai/claude-science/0.1.75/windows-x64.exe",
-          "sha256": "e3a051375ab5613f054e51710fe9a27e96dc54023f099575e7b121e4686d5697"
+          "relay_url": "https://downloads.claude.ai/claude-science/0.1.76/windows-x64.exe",
+          "source_url": "https://downloads.claude.ai/claude-science/0.1.76/windows-x64.exe",
+          "sha256": "6d6b8e8f7edd7ee873309fca73c11ca22a1d7086980544cf06f033d1f28f131d"
         },
         {
           "id": "science-windows-arm64",
           "os": "Windows",
           "arch": "arm64",
           "variant": "Installer",
-          "file": "Claude-Science-0.1.75-Windows-arm64.exe",
-          "size": 174181024,
+          "file": "Claude-Science-0.1.76-Windows-arm64.exe",
+          "size": 174312608,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-science/0.1.75/windows-arm64.exe",
-          "source_url": "https://downloads.claude.ai/claude-science/0.1.75/windows-arm64.exe",
-          "sha256": "fb484c5525a27775250b2c99c671dc57120088d91838aa2c089270947419ba1c"
+          "relay_url": "https://downloads.claude.ai/claude-science/0.1.76/windows-arm64.exe",
+          "source_url": "https://downloads.claude.ai/claude-science/0.1.76/windows-arm64.exe",
+          "sha256": "b3ffa29fae54efceaa08a5d493da01ae28a470c80766635c6dbad233f0027ed1"
         },
         {
           "id": "science-linux-x64",
           "os": "Linux",
           "arch": "x64",
           "variant": "Installer",
-          "file": "Claude-Science-0.1.75-Linux-x64",
-          "size": 170064048,
+          "file": "Claude-Science-0.1.76-Linux-x64",
+          "size": 170195120,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-science/0.1.75/linux-x64",
-          "source_url": "https://downloads.claude.ai/claude-science/0.1.75/linux-x64",
-          "sha256": "621c78a5b55dfcaa7ed66fe1b7f2fc6990157467561fc16cfcf475433913e094"
+          "relay_url": "https://downloads.claude.ai/claude-science/0.1.76/linux-x64",
+          "source_url": "https://downloads.claude.ai/claude-science/0.1.76/linux-x64",
+          "sha256": "f13ccc0e22d92983f5fbf558360cd213cd8629694f00565aa09e281d03f058a0"
         }
       ]
     },
     {
       "id": "claude-code",
       "name": "Claude Code",
-      "version": "2.1.333",
-      "tag": "code-v2.1.333",
+      "version": "2.1.334",
+      "tag": "code-v2.1.334",
       "artifacts": [
         {
           "id": "code-macos-apple-silicon",
           "os": "macOS",
           "arch": "Apple Silicon",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-macOS-arm64",
-          "size": 398428160,
+          "file": "Claude-Code-2.1.334-macOS-arm64",
+          "size": 401383040,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/darwin-arm64/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/darwin-arm64/claude",
-          "sha256": "f6e6e83714cb7d73c65e2235e1df6a008f44e4668b3cfecc1dea9631c8159d12"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/darwin-arm64/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/darwin-arm64/claude",
+          "sha256": "99400f510692e6ff7ce1a5b816c2e88ad5ac8f67e4aac6dfca57d3ac6f6a127d"
         },
         {
           "id": "code-macos-intel",
           "os": "macOS",
           "arch": "Intel",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-macOS-intel",
-          "size": 412479696,
+          "file": "Claude-Code-2.1.334-macOS-intel",
+          "size": 415468368,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/darwin-x64/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/darwin-x64/claude",
-          "sha256": "af29ea4396d01a149c6ac30353f7921a6768615c9193f0ece89cf43238334d0b"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/darwin-x64/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/darwin-x64/claude",
+          "sha256": "43556d67d6755a222191954ea4f76c8059a0f39b18b62b80f556da469c4809a1"
         },
         {
           "id": "code-windows-x64",
           "os": "Windows",
           "arch": "x64",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Windows-x64.exe",
-          "size": 416165024,
+          "file": "Claude-Code-2.1.334-Windows-x64.exe",
+          "size": 419112096,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/win32-x64/claude.exe",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/win32-x64/claude.exe",
-          "sha256": "6d4de3f08b06ffd0170c6104500fb70d432dad62316f641cf1fb523c99ac9b17"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/win32-x64/claude.exe",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/win32-x64/claude.exe",
+          "sha256": "2d475c75332dfeb351a5b3596afdef2d9c9a221364b8c975c52bf350a3f62886"
         },
         {
           "id": "code-windows-arm64",
           "os": "Windows",
           "arch": "arm64",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Windows-arm64.exe",
-          "size": 402147488,
+          "file": "Claude-Code-2.1.334-Windows-arm64.exe",
+          "size": 405092512,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/win32-arm64/claude.exe",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/win32-arm64/claude.exe",
-          "sha256": "5cf3682f8c44019dcd419ff0a46e997135b4bcbbb2363805529b4922f37a928d"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/win32-arm64/claude.exe",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/win32-arm64/claude.exe",
+          "sha256": "311d82699465cbc7f3e3ac1e6696290526164079bcf039a376a4f3c19fd67c63"
         },
         {
           "id": "code-linux-x64",
           "os": "Linux",
           "arch": "x64",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Linux-x64",
-          "size": 414204472,
+          "file": "Claude-Code-2.1.334-Linux-x64",
+          "size": 417153592,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-x64/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-x64/claude",
-          "sha256": "d8b4eb85b7df544a72d690779048ec5eff60c1475f00cdd4f73d0c473634967b"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64/claude",
+          "sha256": "38f89b5acce0c658cd0145adb53b27bcd26fa046f068d858f2df98c9f0467b05"
         },
         {
           "id": "code-linux-x64-musl",
           "os": "Linux",
           "arch": "x64 (musl)",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Linux-x64-musl",
-          "size": 398711568,
+          "file": "Claude-Code-2.1.334-Linux-x64-musl",
+          "size": 401660688,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-x64-musl/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-x64-musl/claude",
-          "sha256": "2c3eba53fb2b0f875026dd952d9128e310239e299a9f6b6576c688f92b6048dd"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64-musl/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64-musl/claude",
+          "sha256": "384473a7defbcb0ce1f6319d41f116aed64bbafbdc0325cd0d0819262fb80261"
         },
         {
           "id": "code-linux-arm64",
           "os": "Linux",
           "arch": "arm64",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Linux-arm64",
-          "size": 397076048,
+          "file": "Claude-Code-2.1.334-Linux-arm64",
+          "size": 400025168,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-arm64/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-arm64/claude",
-          "sha256": "98fbb6645712107686cffc5813b1cf9048611ebf5b7dcc2fe843cebf95ff75b2"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-arm64/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-arm64/claude",
+          "sha256": "a15c00ae43f61525d9820ba3b7c723093228dcb5ed26c1285ca9760f7c95adf9"
         },
         {
           "id": "code-linux-arm64-musl",
           "os": "Linux",
           "arch": "arm64 (musl)",
           "variant": "Binary",
-          "file": "Claude-Code-2.1.333-Linux-arm64-musl",
-          "size": 384793320,
+          "file": "Claude-Code-2.1.334-Linux-arm64-musl",
+          "size": 387742440,
           "mirrored": false,
           "download_url": null,
-          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-arm64-musl/claude",
-          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.333/linux-arm64-musl/claude",
-          "sha256": "149c8d38dae531bdbd50cc5a7c8c0f7a7e94a823ef49469e20c53e29b045d852"
+          "relay_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-arm64-musl/claude",
+          "source_url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-arm64-musl/claude",
+          "sha256": "2d3320f20fbfa7ef690862cab0fa4d64ba87ccef7aab12920bb0028eccdb53ab"
         }
       ]
     }
